@@ -1,4 +1,3 @@
-# WSA_Ghostapp_cleaner
 # WSA Ghost App Cleaner 👻
 
 A unified, automated PowerShell utility designed to detect and surgically remove "ghost" applications from the Windows Subsystem for Android (WSA). 
@@ -6,7 +5,7 @@ A unified, automated PowerShell utility designed to detect and surgically remove
 When Android apps are uninstalled or corrupted halfway, they often leave lingering shortcuts in the Windows Start Menu, ghost listings in Windows Settings, and broken registry entries. This tool automates the multi-step manual process required to bridge the gap between Windows and Android architectures to fully purge them.
 
 ---
-
+    
 ## 🚀 Features
 
 * **Smart Connection Signal:** Active checking mechanism that verifies the Android Debug Bridge (ADB) connection status. If WSA is asleep or offline, the script safely halts to prevent false positive flags.
@@ -62,5 +61,5 @@ if ($activePackages -notcontains $registryPackageName) {
 🤝 Contributing
 Contributions, issues, and feature requests are welcome! Feel free to check the issues page if you want to expand the tool's capabilities (such as adding a GUI interface).
 
-📄 License
+📄 License            
 This project is licensed under the MIT License. Feel free to modify and share it.
